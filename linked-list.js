@@ -159,13 +159,3 @@ class Node {
     this.pointer = pointer;
   }
 }
-
-const list = new LinkedList();
-list.append('person');
-list.append('dog');
-list.prepend('thing');
-list.insertAt(3, 'pop', 'corn');
-console.log(list.toString());
-list.removeAt(4);
-console.log(list.toString());
-console.log(list.tail())
